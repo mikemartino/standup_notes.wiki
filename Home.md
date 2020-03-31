@@ -23,9 +23,9 @@ Set your `$EDITOR` environment variable (in your __.bashrc__) to tell `standup-n
 
 ## Only chumps right-click to _Copy and Paste_
 
-You heard me. And I know you're no chump. Use `standup-notes` seamless `--copy-today` feature to get those notes prepped for your meeting on the fly. So fly.
+You heard me. And I know you're no chump. Use `standup-notes` to seamlessly `--copy-today`'s notes and by ready for that meeting on the fly. So fly.
 
-## I have kids. I don't sleep. My brain is basically just scrambled eggs. So I use templates
+## I have kids. I don't sleep. My brain is basically just scrambled eggs. I use templates.
 
 Get to the point. I can't remember what I like (italics vs. headings). I just do what my template tells me. 
 
